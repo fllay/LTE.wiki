@@ -1,6 +1,6 @@
 Welcome to the LTE wiki!
 
-srelte directory contains the config files. enb.conf is a config file for enodeB. The importance parameters are the following:
+srelte directory contains the config files. `enb.conf` is a config file for enodeB. The importance parameters are the following:
 
 ```
 [enb]
