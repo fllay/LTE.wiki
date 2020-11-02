@@ -14,6 +14,8 @@ sreLTE will be used for both EPC and eNodeB.
 
 srelte directory contains the config files. `enb.conf` is a config file for enodeB. The importance parameters are the following:
 
+### eNB section
+
 ```
 [enb]
 enb_id = 0x19B  
@@ -38,6 +40,26 @@ n_prb:          Number of Physical Resource Blocks (6,15,25,50,75,100) with the 
 Transmission mode 1 (single antenna), 2 (transmit diversity), 3 (CCD) and 4 (closed-loop spatial multiplexing) (https://docs.srslte.com/en/latest/srsenb/source/1_enb_intro.html)
 
 `nof_ports` is the number of RF ports used in SDR (BladeRF). For `tm = 2, 3, 4`, the number of ports is needed to be 2.   
+
+### RF Section
+```
+[rf]
+#dl_earfcn = 3400
+dl_earfcn = 1201
+tx_gain = 80
+#rx_gain = 40
+
+device_name = bladeRF
+
+# For best performance in 2x2 MIMO and >= 15 MHz use the following device_args settings:
+#     USRP B210: num_recv_frames=64,num_send_frames=64
+
+# For best performance when BW<5 MHz (25 PRB), use the following device_args settings:
+#     USRP B210: send_frame_size=512,recv_frame_size=512
+
+#device_args = auto
+time_adv_nsamples = 27
+```
 
 IMSI : 724110000037980
 
