@@ -10,7 +10,7 @@ Welcome to the LTE wiki!
 
 # Software Components
 
-sreLTE will be used for both EPC and ended
+sreLTE will be used for both EPC and eNodeB.
 
 srelte directory contains the config files. `enb.conf` is a config file for enodeB. The importance parameters are the following:
 
