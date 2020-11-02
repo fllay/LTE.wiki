@@ -14,6 +14,7 @@ n_prb = 15
 tm = 4  
 nof_ports = 2
 ```
+MCC (Mobile country code) are listed in https://en.wikipedia.org/wiki/Mobile_country_code
 
 IMSI : 724110000037980
 
