@@ -15,7 +15,13 @@ tm = 4
 nof_ports = 2
 ```
 MCC (Mobile country code) are listed in https://en.wikipedia.org/wiki/Mobile_country_code. In this example. mcc = 724 is a code for Brazil. 
-MNC (Mobile network code) is an operator code. We use 11 in this example. n_prb is the bandwidth of the signal. tm is transmission mode detailed in the following:
+MNC (Mobile network code) is an operator code. We use 11 in this example. n_prb is the bandwidth of the signal and it is given by the following number of resource blocks:
+
+n_prb:          Number of Physical Resource Blocks (6,15,25,50,75,100) with the corresponding bandwidth 1.4, 3, 5, 10, 15 and 20 MHz respectively. 
+
+
+
+ tm is transmission mode detailed in the following:
 
 Transmission mode 1 (single antenna), 2 (transmit diversity), 3 (CCD) and 4 (closed-loop spatial multiplexing) (https://docs.srslte.com/en/latest/srsenb/source/1_enb_intro.html)
 
