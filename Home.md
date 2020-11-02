@@ -2,16 +2,16 @@ Welcome to the LTE wiki!
 
 srelte directory contains the config files. enb.conf is a config file for enodeB. The importance parameters are the following:
 
-`[enb]\
-enb_id = 0x19B\  
-mcc = 724\
+```[enb]
+enb_id = 0x19B  
+mcc = 724
 mnc = 11  
 mme_addr = 127.0.1.100  
 gtp_bind_addr = 127.0.1.1  
 s1c_bind_addr = 127.0.1.1  
 n_prb = 15  
 tm = 4  
-nof_ports = 2`
+nof_ports = 2```
 
 IMSI : 724110000037980
 
