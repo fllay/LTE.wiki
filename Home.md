@@ -1,5 +1,17 @@
 Welcome to the LTE wiki!
 
+# Hardware used
+
+1. SDR : BladeRF
+2. LTE antennas: 4 of them
+3. An Intel x86 Ubuntu (18.04) computer
+4. COTS UE: Samsung Galaxy J7
+5. A writable SIM card: This one from AliExpress is good. https://www.aliexpress.com/item/32900944064.html?spm=a2g0s.9042311.0.0.57ad4c4dEW1tZ9
+
+# Software Components
+
+sreLTE will be used for both EPC and ended
+
 srelte directory contains the config files. `enb.conf` is a config file for enodeB. The importance parameters are the following:
 
 ```
