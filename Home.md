@@ -25,6 +25,8 @@ n_prb:          Number of Physical Resource Blocks (6,15,25,50,75,100) with the 
 
 Transmission mode 1 (single antenna), 2 (transmit diversity), 3 (CCD) and 4 (closed-loop spatial multiplexing) (https://docs.srslte.com/en/latest/srsenb/source/1_enb_intro.html)
 
+`nof_ports` is the number of RF ports used in SDR (BladeRF). For `tm = 2, 3, 4`, the number of ports is needed to be 2.   
+
 IMSI : 724110000037980
 
 KI: D1DB253527F74EE087F6EEF87E5D64D6
