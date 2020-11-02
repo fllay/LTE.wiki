@@ -5,14 +5,14 @@ srelte directory contains the config files. `enb.conf` is a config file for enod
 ```
 [enb]
 enb_id = 0x19B  
-mcc = 724
-mnc = 11  
+**mcc = 724**
+**mnc = 11  **
 mme_addr = 127.0.1.100  
 gtp_bind_addr = 127.0.1.1  
 s1c_bind_addr = 127.0.1.1  
-n_prb = 15  
-tm = 4  
-nof_ports = 2
+**n_prb = 15  **
+**tm = 4  **
+**nof_ports = 2**
 ```
 MCC (Mobile country code) are listed in https://en.wikipedia.org/wiki/Mobile_country_code. In this example. mcc = 724 is a code for Brazil. 
 MNC (Mobile network code) is an operator code. We use 11 in this example. n_prb is the bandwidth of the signal and it is given by the following number of resource blocks:
