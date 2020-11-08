@@ -61,6 +61,7 @@ device_name = bladeRF
 time_adv_nsamples = 27
 ```
 
+`dl_earfcn` is the downlink frequency. It is specified by earfcn number. These number is given in https://www.cablefree.net/wirelesstechnology/4glte/lte-carrier-frequency-earfcn/
 
 ```
 pi@pi-ros:~$ sudo srsepc
