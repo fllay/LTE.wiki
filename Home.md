@@ -69,6 +69,7 @@ For example, `dl_earfcn = 1201` is corresponds to
 | --- | --- | --- | --- | --- | --- | --- | --- | 
 |3 |	1800+	|75	|FDD	|1201	|1805.10 |	19201 |	1710.10|
 
+`tx_gain = 80` seems to be ok for BladeRF. The RX gain `rx_gain = 40` is commented out to set as automatic gain control (AGC). This seems to be better performance for BladeRF. `time_adv_nsamples = 27` is set as per recommendation in the config file for BladeRF SDR.
 
 ```
 pi@pi-ros:~$ sudo srsenb
