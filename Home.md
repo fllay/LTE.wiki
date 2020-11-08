@@ -71,6 +71,40 @@ For example, `dl_earfcn = 1201` is corresponds to
 
 
 ```
+pi@pi-ros:~$ sudo srsenb
+[sudo] password for pi: 
+---  Software Radio Systems LTE eNodeB  ---
+
+Reading configuration file /home/pi/.config/srslte/enb.conf...
+WARNING: cpu0 scaling governor is not set to performance mode. Realtime processing could be compromised. Consider setting it to performance mode before running the application.
+
+Built in Release mode using 20.10.0.
+
+/home/pi/LTE/srsLTE-release_20_10/srsenb/src/enb_cfg_parser.cc.890: Force DL EARFCN for cell PCI=1 to 1201
+
+Opening 2 channels in RF device=bladeRF with args=default
+Opening bladeRF...
+Set RX sampling rate 1.92 Mhz, filter BW: 1.92 Mhz
+
+==== eNodeB started ===
+Type <t> to view trace
+Starting plot for worker_id=0
+Creating plot window 'srsENB PCI 1'...
+QStandardPaths: XDG_RUNTIME_DIR not set, defaulting to '/tmp/runtime-root'
+Set RX sampling rate 11.52 Mhz, filter BW: 9.22 Mhz
+Setting manual TX/RX offset to 27 samples
+Setting frequency: DL=1805.1 Mhz, UL=1710.1 MHz for cc_idx=0
+set TX frequency to 1805100000
+set TX frequency to 1805100000
+set RX frequency to 1710100000
+set RX frequency to 1710100000
+libGL error: No matching fbConfigs or visuals found
+libGL error: failed to load driver: swrast
+RACH:  tti=3301, cc=0, preamble=26, offset=9, temp_crnti=0x46
+User 0x46 connected
+```
+
+```
 pi@pi-ros:~$ sudo srsepc
 [sudo] password for pi: 
 
