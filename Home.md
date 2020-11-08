@@ -66,6 +66,7 @@ time_adv_nsamples = 27
 For example, `dl_earfcn = 1201` is corresponds to  
 
 |Band |	Name |	Bandwidth (MHz)|Mode |	Earfcn DL |	Downlink (MHz) |	Earfcn UL |	Uplink (MHz) |
+| --- | --- | --- | --- | --- | --- | --- | --- | 
 |3 |	1800+	|75	|FDD	|1201	|1805.10 |	19201 |	1710.10|
 
 
