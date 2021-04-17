@@ -205,6 +205,6 @@ Sysmocom uSIM
 
 
 
-Maquit network
-``` sudo srsepc_if_masq.sh wlp58s0
-```
+IP Masquerade
+
+```sudo srsepc_if_masq.sh wlp58s0```
