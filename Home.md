@@ -207,4 +207,53 @@ Sysmocom uSIM
 
 IP Masquerade
 
+```
+pi@pi:~$ ifconfig
+enp0s31f6: flags=4099<UP,BROADCAST,MULTICAST>  mtu 1500
+        ether 54:e1:ad:6c:2e:0a  txqueuelen 1000  (Ethernet)
+        RX packets 0  bytes 0 (0.0 B)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 0  bytes 0 (0.0 B)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+        device interrupt 16  memory 0xf2200000-f2220000  
+
+lo: flags=73<UP,LOOPBACK,RUNNING>  mtu 65536
+        inet 127.0.0.1  netmask 255.0.0.0
+        inet6 ::1  prefixlen 128  scopeid 0x10<host>
+        loop  txqueuelen 1000  (Local Loopback)
+        RX packets 4329  bytes 474172 (474.1 KB)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 4329  bytes 474172 (474.1 KB)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+srs_spgw_sgi: flags=4305<UP,POINTOPOINT,RUNNING,NOARP,MULTICAST>  mtu 1500
+        inet 172.16.0.1  netmask 255.255.255.0  destination 172.16.0.1
+        inet6 fe80::e3ce:9069:3918:4685  prefixlen 64  scopeid 0x20<link>
+        unspec 00-00-00-00-00-00-00-00-00-00-00-00-00-00-00-00  txqueuelen 500  (UNSPEC)
+        RX packets 1149  bytes 79586 (79.5 KB)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 70  bytes 10832 (10.8 KB)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+wlp58s0: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 1500
+        inet 192.168.68.101  netmask 255.255.255.0  broadcast 192.168.68.255
+        inet6 fe80::e1d:cbc3:8067:223e  prefixlen 64  scopeid 0x20<link>
+        ether cc:2f:71:31:22:ac  txqueuelen 1000  (Ethernet)
+        RX packets 52105  bytes 57335889 (57.3 MB)
+        RX errors 0  dropped 1  overruns 0  frame 0
+        TX packets 18217  bytes 4193544 (4.1 MB)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+```
+Let take a look which interface get assigned IP. In this example, wlp58s0 interface gets IP 192.168.68.101 and hence we will masquerade this interface
 ```sudo srsepc_if_masq.sh wlp58s0```
+
+then we start epc
+```
+sudo epc
+```
+when epc has started, we can start enb
+```
+sudo srsenb
+```
+
