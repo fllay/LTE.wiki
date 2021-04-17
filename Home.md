@@ -205,7 +205,7 @@ Sysmocom uSIM
 
 
 
-#Step to start LTE basestation
+# Step to start LTE basestation
 
 ```
 pi@pi:~$ ifconfig
