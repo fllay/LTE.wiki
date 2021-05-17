@@ -246,11 +246,12 @@ wlp58s0: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 1500
 
 ```
 Let take a look which interface get assigned IP. In this example, wlp58s0 interface gets IP 192.168.68.101 and hence we will masquerade this interface
+
 ```sudo srsepc_if_masq.sh wlp58s0```
 
 then we start epc
 ```
-sudo epc
+sudo srsepc
 ```
 when epc has started, we can start enb
 ```
