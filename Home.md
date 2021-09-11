@@ -177,6 +177,8 @@ Received GTP-C PDU. Message type: GTPC_MSG_TYPE_MODIFY_BEARER_REQUEST
 Sending EMM Information
 ```
 
+Colab notebook to generate KI and OPC [colab](https://colab.research.google.com/drive/12GykMNkElpoFBkKINklVgW8gqLLzaTMi?usp=sharing)
+
 IMSI : 724110000037980
 KI: D1DB253527F74EE087F6EEF87E5D64D6
 OPC :3FED1A5D3775EEE38B988C1044D3A081
