@@ -177,6 +177,13 @@ Received GTP-C PDU. Message type: GTPC_MSG_TYPE_MODIFY_BEARER_REQUEST
 Sending EMM Information
 ```
 
+#Configure Open5GS 
+
+The subscriber data can be edited by using webUI `localhost:3000`. 
+
+![webUI](https://github.com/fllay/LTE/blob/main/figures/Screen%20Shot%202564-09-12%20at%2009.22.35.png)
+
+
 Colab notebook to generate KI and OPC [colab](https://colab.research.google.com/drive/12GykMNkElpoFBkKINklVgW8gqLLzaTMi?usp=sharing)
 
 IMSI : 724110000037980
