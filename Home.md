@@ -5,7 +5,7 @@ Welcome to the LTE wiki!
 1. SDR : BladeRF Micro 2.0 
 2. LTE antennas: 4 of them
 3. An Intel x86 Ubuntu (18.04) computer
-4. COTS UE: Samsung Galaxy J7
+4. COTS UE: Samsung Galaxy J7 and HUAWEI E3372H
 5. A writable SIM card: This one from AliExpress is good. It includes 5 blank SIM cards, SIM card reader and writer and SIM card adapter. The seller also provide a link for the software. https://www.aliexpress.com/item/32900944064.html?spm=a2g0s.9042311.0.0.57ad4c4dEW1tZ9
 
 # Software Components
