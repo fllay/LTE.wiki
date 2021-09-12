@@ -177,7 +177,7 @@ Received GTP-C PDU. Message type: GTPC_MSG_TYPE_MODIFY_BEARER_REQUEST
 Sending EMM Information
 ```
 
-#Configure Open5GS 
+###Configure Open5GS 
 
 The subscriber data can be edited by using webUI `localhost:3000`. 
 The first part is subscriber configuration where IMSI, KI and OPc are stored. 
