@@ -10,6 +10,47 @@ Welcome to the LTE wiki!
 
 # Software Components
 
+### ePC section
+
+```
+#####################################################################
+#                   srsEPC configuration file
+#####################################################################
+
+#####################################################################
+# MME configuration
+#
+# mme_code:         8-bit MME code identifies the MME within a group.
+# mme_group:        16-bit MME group identifier.
+# tac:              16-bit Tracking Area Code.
+# mcc:              Mobile Country Code
+# mnc:              Mobile Network Code
+# apn:		          Set Access Point Name (APN)
+# mme_bind_addr:    IP bind addr to listen for eNB S1-MME connnections
+# dns_addr:         DNS server address for the UEs
+# encryption_algo:  Preferred encryption algorithm for NAS layer 
+#                   (default: EEA0, support: EEA1, EEA2)
+# integrity_algo:   Preferred integrity protection algorithm for NAS 
+#                   (default: EIA1, support: EIA1, EIA2 (EIA0 not support)
+# paging_timer:     Value of paging timer in seconds (T3413)
+#
+#####################################################################
+[mme]
+mme_code = 0x1a
+mme_group = 0x0001
+tac = 0x0007
+mcc = 724
+mnc = 11
+mme_bind_addr = 127.0.1.100
+apn = zap.vivo.com.br
+dns_addr = 8.8.8.8
+encryption_algo = EEA0
+integrity_algo = EIA1
+paging_timer = 2
+```
+
+edit `mcc`, `mnc`, and `app`
+
 sreLTE will be used for both EPC and eNodeB.
 
 srelte directory contains the config files. `enb.conf` is a config file for enodeB. The importance parameters are the following:
